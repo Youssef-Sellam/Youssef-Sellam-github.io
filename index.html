@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SchoolRide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="bg-gradient-to-br from-black via-gray-600 to-black min-h-screen">
+     <div class="container mx-auto px-10 py-6">
+        <header class="bg-violet-900 py-5 shadow-md absolute inset-x-0 top-0  rounded-lg mb-6">
+            <div class="text-center">
+                <h1 class="text-4xl font-bold mb-4 text-white">SchoolRide </h1>
+                <p class="text-lg text-white">Buona esperienza</p>
+            </div>
+            <button class="fixed top-1 right-5 bg-gray-700 text-white p-4 rounded-full shadow-lg hover:bg-violet-800 transition duration-300 z-50">
+                <i class="fa-solid fa-arrow-up text-2xl"></i>accedi 
+            </button>   
+        </header>
+    </div>
+    <div class="text-right mt-20">
+        <p class="text-white text-2xl font-semibold mb-2">Buongiorno</p>
+        <p id="data" class="text-white text-2xl"></p>
+    </div>
+
+     <section class="bg-white rounded-lg shadow p-5 mb-5 absolute left-10 text-gray-800" >
+        <h2 class="text-xl font-semibold mb-4 text-gray-800">
+            <span class="text-2xl">viaggia con altri per nuove amicizie e inquinare meno</span>
+        </h2>
+        <button class="bg-violet-900 text-white px-4 py-2 rounded hover:bg-violet-600 transition duration-300 flex items-center">    
+            <i class="fa-solid fa-bars text-2xl"></i> try now
+        </button>
+    </section>
+
+    <footer class="bg-violet-900 text-white py-6 mt-32 rounded-lg shadow-md text-center absolute inset-x-0 bottom-0">
+        <p class="text-lg">SchoolRide</p>
+    </footer>
+
+    <script>
+    const giorni = ["Domenica", "Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato"];
+    const mesi = [
+        "Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno",
+        "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"
+    ];
+    const d = new Date();
+    const dataItaliana = `${giorni[d.getDay()]} ${d.getDate()} ${mesi[d.getMonth()]} ${d.getFullYear()}`;
+    document.getElementById("data").innerHTML = dataItaliana;
+
+    //funzione per mettere "Buongiorno", "Buon pomeriggio", "Buona sera" o "Buona notte" in automatico 
+
+    </script>
+</body>
+</html>
